@@ -1,0 +1,56 @@
+﻿[
+    {
+        "id":  "product-1",
+        "file":  "Adeam Fashion Collections For Women _ Moda Operandi.jpg",
+        "path":  "products/Adeam Fashion Collections For Women _ Moda Operandi.jpg",
+        "basename":  "Adeam Fashion Collections For Women _ Moda Operandi"
+    },
+    {
+        "id":  "product-2",
+        "file":  "High-Waist Korean Trousers with Wide Baggy Fit.jpg",
+        "path":  "products/High-Waist Korean Trousers with Wide Baggy Fit.jpg",
+        "basename":  "High-Waist Korean Trousers with Wide Baggy Fit"
+    },
+    {
+        "id":  "product-3",
+        "file":  "New york top.jpg",
+        "path":  "products/New york top.jpg",
+        "basename":  "New york top"
+    },
+    {
+        "id":  "product-4",
+        "file":  "Stiletto din piele lacuita Massy Claret Red pentru damă.jpg",
+        "path":  "products/Stiletto din piele lacuita Massy Claret Red pentru damă.jpg",
+        "basename":  "Stiletto din piele lacuita Massy Claret Red pentru damă"
+    },
+    {
+        "id":  "product-5",
+        "file":  "Без названия (82).jpg",
+        "path":  "products/Без названия (82).jpg",
+        "basename":  "Без названия (82)"
+    },
+    {
+        "id":  "product-6",
+        "file":  "Без названия (83).jpg",
+        "path":  "products/Без названия (83).jpg",
+        "basename":  "Без названия (83)"
+    },
+    {
+        "id":  "product-7",
+        "file":  "Без названия (84).jpg",
+        "path":  "products/Без названия (84).jpg",
+        "basename":  "Без названия (84)"
+    },
+    {
+        "id":  "product-8",
+        "file":  "Без названия (85).jpg",
+        "path":  "products/Без названия (85).jpg",
+        "basename":  "Без названия (85)"
+    },
+    {
+        "id":  "product-9",
+        "file":  "Без названия (86).jpg",
+        "path":  "products/Без названия (86).jpg",
+        "basename":  "Без названия (86)"
+    }
+]

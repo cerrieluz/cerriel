@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shopping Bag | Cerriel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Hanken+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e9e8e7",
+                        "outline-variant": "#cfc4c5",
+                        "surface-tint": "#5e5e5e",
+                        "on-background": "#1b1c1c",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-container-highest": "#e4e2e2",
+                        "on-secondary-container": "#676461",
+                        "primary-fixed": "#e2e2e2",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#c6c6c6",
+                        "outline": "#7e7576",
+                        "surface-container": "#efeded",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#1b1b1b",
+                        "surface": "#fbf9f9",
+                        "surface-dim": "#dbdad9",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-bright": "#fbf9f9",
+                        "secondary-fixed": "#e7e1dd",
+                        "surface-variant": "#e4e2e2",
+                        "inverse-surface": "#303031",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f5f3f3",
+                        "on-surface-variant": "#4c4546",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#494644",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f2f0f0",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-surface": "#1b1c1c",
+                        "secondary-fixed-dim": "#cbc5c2",
+                        "tertiary-container": "#1b1b1b",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-fixed": "#1d1b19",
+                        "secondary": "#615e5b",
+                        "on-primary-container": "#848484",
+                        "primary": "#000000",
+                        "secondary-container": "#e7e1dd",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "background": "#fbf9f9",
+                        "tertiary": "#000000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "container-max": "1440px",
+                        "margin-mobile": "20px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "display-lg": ["Bodoni Moda"],
+                        "headline-md": ["Bodoni Moda"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Bodoni Moda"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "label-sm": ["10px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f9;
+            color: #1b1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Custom scrollbar for high-end feel */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #fbf9f9; }
+        ::-webkit-scrollbar-thumb { background: #cfc4c5; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 border-b border-outline-variant bg-surface dark:bg-surface-dim flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity text-primary duration-300 ease-in-out">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="font-display-lg text-headline-lg-mobile md:text-headline-lg tracking-widest uppercase text-primary">
+            Cerriel
+        </div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity text-primary duration-300 ease-in-out relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[8px] w-3 h-3 flex items-center justify-center rounded-full">2</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-24 pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-12">
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-2">Shopping Bag</h1>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">2 Items Selected</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-16">
+<!-- Items Section -->
+<div class="lg:col-span-8">
+<div class="flex flex-col gap-12">
+<!-- Cart Item 1 -->
+<div class="flex flex-col md:flex-row gap-6 md:items-center pb-12 border-b border-outline-variant">
+<div class="w-32 aspect-[3/4] overflow-hidden bg-surface-container flex-shrink-0">
+<img alt="Silk Drape Dress" class="w-full h-full object-cover" data-alt="A studio photograph of a premium silk drape dress in a deep charcoal grey, hanging against a minimalist off-white background. The lighting is soft and editorial, highlighting the fluid texture of the luxury fabric. The image maintains a high-contrast, clean aesthetic consistent with high-end fashion lookbooks. The mood is sophisticated and exclusive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAGgA0M2A5IKvBX5_R2Gn1Xgb4MXkLfRn2Du62AtiMP-WIXCJfaWZevofjQ6d4-Pbe7Ld0QM2r3i5rKVh_yTSv6A3igGEx4ybPPrH_2hEksuH4QBVr3kbmW7ftrbh613K6jZB93H4O4zna0ek6JflxqvT4GX0lxahhm41wGco0mMzjCY0EcwXRxkjT4ivFN0DYKdQ3EzlwMrjjm8AZVpBT8J6Uaq6QkfBGrKpeiw5OTLjre5agaXySa5aeoK_rEFTXZBqfnT9I_zU"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="font-label-md text-label-md text-primary uppercase tracking-widest mb-1">Cerriel Atelier</p>
+<h3 class="font-headline-md text-headline-md mb-2">Silk Drape Evening Gown</h3>
+</div>
+<p class="font-body-md text-body-md font-semibold">$1,240.00</p>
+</div>
+<div class="flex flex-col gap-1 text-on-surface-variant font-label-md text-label-md uppercase mb-6">
+<span>Size: EU 38</span>
+<span>Color: Onyx Black</span>
+</div>
+<button class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-error transition-colors uppercase tracking-widest">
+<span class="material-symbols-outlined text-[16px]">close</span>
+                                Remove
+                            </button>
+</div>
+</div>
+<!-- Cart Item 2 -->
+<div class="flex flex-col md:flex-row gap-6 md:items-center pb-12 border-b border-outline-variant">
+<div class="w-32 aspect-[3/4] overflow-hidden bg-surface-container flex-shrink-0">
+<img alt="Leather Clutch" class="w-full h-full object-cover" data-alt="A close-up product shot of a minimalist black leather architectural clutch bag placed on a white marble pedestal. The lighting is crisp and directional, creating subtle shadows that define the bag's sharp edges. The overall aesthetic is ultra-modern and high-end, utilizing a monochromatic palette of blacks and whites to evoke a sense of luxury and status." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApcVBxotMoA7j_WivmdKFm2UvAElz3JdeHCiYkPOTtqTvDWyw4JJvmDECcuvYGBbibXhaA7xVm-jJcJcEL4HlxJL87yuk3XuRb_BUmr6hSlFp6ffcuQuCTbrEPgK4Id9lOHkh2aL8VVlNhV22LxLgWy7fH6_0woaZMgYFiUkF-B6WbwR6yCNHE4JhtYK1TMA5yjy1DGN9Ts-HbvyHqEIHprvwsTdktRrsXrTZK1bxwWD9SMJczzjfmi73zZxBMc9juf-hSqASO-0c"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="font-label-md text-label-md text-primary uppercase tracking-widest mb-1">Cerriel Accessories</p>
+<h3 class="font-headline-md text-headline-md mb-2">Structured Leather Envelope Clutch</h3>
+</div>
+<p class="font-body-md text-body-md font-semibold">$680.00</p>
+</div>
+<div class="flex flex-col gap-1 text-on-surface-variant font-label-md text-label-md uppercase mb-6">
+<span>Size: One Size</span>
+<span>Color: Noir</span>
+</div>
+<button class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-error transition-colors uppercase tracking-widest">
+<span class="material-symbols-outlined text-[16px]">close</span>
+                                Remove
+                            </button>
+</div>
+</div>
+</div>
+<!-- Suggested Addition (Bento Grid Style) -->
+<div class="mt-section-gap">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-8 text-center">Complete the Look</h4>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Heels" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Modern minimalist black high-heeled sandals with thin straps shown in a high-fashion editorial style. The footwear is presented against a stark white background with dramatic, sharp lighting. The composition is clean and architectural, highlighting the sleek silhouette of the designer shoes. The color scheme is strictly black and white, conveying an aura of timeless elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkV8zjQ8oj-feeNL8XiCGsCwZtiHdPiWnZFvMrOIc0gbUnk5THTeq2WRptP3-tuvDkZQNIBtA1YWzz7esHkvOzif6USZPPRDes7BE7-wQshwMfWng0ZhrVW20gVXnOdHLyUjwul4XJ-F2CTVwxf8AlYgKodVgt35g3KYILlC1XYYt8F4i-_MbxPFmjNcgg458qahPHWrJMVxKZxAfVVcVBk7cZ2QSesnK9s8FEyNSV3JkHkk-8qZmzjvPw9VLhpkKSMwKuCQ0J1tw"/>
+</div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Sculptural Heel</p>
+<p class="font-body-md text-body-md">$450</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Earrings" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Close-up of elegant gold architectural earrings featuring geometric shapes. The jewelry is captured in high-resolution, emphasizing its polished finish and refined design. Set against a minimalist grey background with soft, diffused lighting, the image radiates luxury and sophistication. The overall visual style is editorial and clean, focusing on the product as art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo91KHdnn2Ej7YnwuCxAdUJk1QRo0zMkO79axeVklw-3uo1C11-kzD5Y-L0sFbv-NQYDX3ULXxspprPWK4zEYY6Kq63fXuPF83yVJ2nm7pkanxp5I8-JsCoru9aPvM-wJI-z2Jsx8nXDa3Ry822klsurCLnhO2pK1wdsGZidMuaOa3hjC8vDJ0R8xDYl-rMvZHb7Nuz_JMrZ_WbIphm46PdNX4vAzSIqBz880YRxIfHXwhBVz4h3SXWfP47F6uJ214Ohi7RhyKbDU"/>
+</div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Orbital Earring</p>
+<p class="font-body-md text-body-md">$220</p>
+</div>
+<div class="hidden md:block group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Belt" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A luxury black leather belt with a subtle silver buckle, displayed in a minimalist, high-fashion layout. The lighting is low-key and directional, creating a sense of depth and mystery. The fabric of the leather is visible in high detail, suggesting premium quality. The composition is clean and focused, adhering to a sophisticated monochrome palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMLqlFwv20AiNkUeYPknziyuatadM30_fUgqWEI5QBBHkTQsfiWdMHM1TT86TanwrzDv4uy7OK3yuKoXX4u2fSRB425pzaDl6y7sTKnOBbbcvIOXmw0uicI6eh0pSXbqkgxW0UEHTWc8A2u4HU4skpdT-CPBCdPkhBBjhBB6yj9-LtoWfCMc37vkAPzyvOFKxHhlLp9RShAl7kAtqWK9g6lYPNhELR1NTVlSBQPS8KfZzc_ReUSTf6wqZMd3OaIAeaxH2xH-geJ0o"/>
+</div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Tapered Belt</p>
+<p class="font-body-md text-body-md">$180</p>
+</div>
+<div class="hidden md:block group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Perfume" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A sleek, minimalist glass perfume bottle with a simple black cap, set against a bright, airy background. The lighting is soft and ethereal, suggesting a light and sophisticated fragrance. The image is framed as a high-end editorial product shot, utilizing whitespace and high contrast to create a feeling of exclusivity and calm. The palette is neutral and refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCND5NTt9kb95RUBGLI8mS8xGi9tvmAIcUmr1JpdCXZwc_o-N7q_pqjESWwjavXHmpoqnFCmlrXwAK9y5tHHx4eJ9c0lCTlZ19h5S2xW4wmV_de4Lz4ACs8nfAgua4c7jpJxa3m1GUsIAelxUecTMzq1_c7epHkoNwsW7psi0_YuNJp0HwUtByV52L-77d0LfeRByqUKibMXH3nbHLUSehVEYCD0lnB33-Y5jBXKv6C02zfSeRoel2UWcnjk1EejeqQo-QB52GBsF4"/>
+</div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Cerriel L'Eau</p>
+<p class="font-body-md text-body-md">$145</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Section -->
+<div class="lg:col-span-4">
+<div class="bg-white border border-outline-variant p-8 sticky top-24">
+<h2 class="font-headline-md text-headline-md mb-8">Summary</h2>
+<div class="flex flex-col gap-4 mb-8">
+<div class="flex justify-between font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">
+<span>Subtotal</span>
+<span class="text-primary font-bold">$1,920.00</span>
+</div>
+<div class="flex justify-between font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-primary">Complimentary</span>
+</div>
+<div class="flex justify-between font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">
+<span>Tax</span>
+<span class="text-primary font-bold">$153.60</span>
+</div>
+</div>
+<div class="border-t border-outline-variant pt-6 mb-10 flex justify-between items-end">
+<span class="font-label-md text-label-md uppercase tracking-widest">Total</span>
+<span class="font-headline-md text-headline-md">$2,073.60</span>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md uppercase tracking-[0.2em] py-5 hover:opacity-90 transition-opacity mb-4">
+                        Proceed to Checkout
+                    </button>
+<p class="font-label-sm text-label-sm text-center text-on-surface-variant px-4">
+                        Secure checkout powered by Cerriel Private Banking. Free returns within 30 days.
+                    </p>
+<div class="mt-8 pt-8 border-t border-outline-variant">
+<div class="flex items-center gap-4 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined">verified</span>
+<p class="font-label-sm text-label-sm uppercase tracking-widest">Authenticity Guaranteed</p>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined">local_shipping</span>
+<p class="font-label-sm text-label-sm uppercase tracking-widest">Global Express Delivery</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center py-3 bg-surface border-t border-outline-variant">
+<button class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-label-sm mt-1">Shop</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary font-bold scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+<span class="font-label-sm text-label-sm mt-1">Bag</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-sm text-label-sm mt-1">Favorites</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm mt-1">Profile</span>
+</button>
+</nav>
+</body></html>
